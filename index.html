@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BST Innovation Lab</title>
+  <meta name="theme-color" content="#1371ff">
+  <meta name="description" content="Build, break and ship with the BST Innovation Lab. Explore student clubs, projects and ways to join.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="./js/script.js" defer></script>
+</head>
+<body>
+  <main class="hero">
+
+    <header class="header">
+      <div class="brand">
+        <img src="./assets/logo/bosscoder-logo-colour.png" alt="Bosscoder School of Technology">
+        <span>Innovation Lab</span>
+      </div>
+      <nav>
+        <a href="#clubs">CLUBS</a>
+        <a href="#projects">PROJECTS</a>
+        <a href="#join">JOIN</a>
+      </nav>
+    </header>
+
+    <section class="content">
+      <h1>WHERE IDEAS <strong>BECOME<br>PRODUCTS</strong> AT BST</h1>
+      <p>The BST Innovation Lab is where students build, break and ship.</p>
+      <div class="buttons">
+        <a href="#join" class="btn btn-fill">Join the lab</a>
+        <a href="#projects" class="btn btn-line">See projects</a>
+      </div>
+      <div class="news">
+        <span>LAB NEWS</span>
+        <h2>What’s new at the lab?</h2>
+      </div>
+    </section>
+    <img class="cubes" src="./assets/art/cubes-hero.svg" alt="Colorful cubes illustration">
+    
+  </main>
+
+  <section class="lab" id="clubs">
+    <h2>What happens in the lab.</h2>
+
+    <div class="cards">
+      <article class="card big">
+        <img src="./assets/art/cubes-features.svg" alt="Cubes illustration for hackathons">
+        <div class="info">
+          <h3>B/STACK hackathons</h3>
+          <p>Ideathon, Protothon, RAG-A-THON and GAME-I-THON. A new challenge every month.</p>
+        </div>
+      </article>
+
+      <article class="card robot">
+        <div>
+          <h3>Robotics lab</h3>
+          <p>Kits, sensors and mentors on the 2nd floor.</p>
+        </div>
+        <img src="./assets/art/cubes-robotics-mini.svg" alt="Cubes illustration for robotics">
+      </article>
+
+      <article class="card open">
+        <h3>Open source studio</h3>
+        <p>Ship real contributions and build a public portfolio.</p>
+      </article>
+    </div>
+    <div class="stats">
+      <img src="./assets/art/cubes-stats.svg" alt="Cubes illustration for lab statistics">
+      <ul>
+        <li><b>4</b>tech clubs run by students</li>
+        <li><b>4</b>hackathon formats every cycle</li>
+        <li><b>1</b>campus, S-VYASA</li>
+      </ul>
+    </div>
+
+    <h2 id="projects">Featured builds.</h2>
+    <div class="three">
+      <article class="build">
+        <img src="./assets/art/cubes-project-1.svg" alt="Project 1">
+        <div>
+          <h3>Smart attendance bot</h3>
+          <small>Robotics club</small>
+          <p>A line-follower that became a classroom check-in robot.</p>
+        </div>
+      </article>
+      <article class="build">
+        <img src="./assets/art/cubes-project-2.svg" alt="Project 2">
+        <div>
+          <h3>RAG study assistant</h3>
+          <small>RAG-A-THON</small>
+          <p>Ask questions over course notes and get cited answers.</p>
+        </div>
+      </article>
+      <article class="build">
+        <img src="./assets/art/cubes-project-3.svg" alt="Projects-3">
+        <div>
+          <h3>Open-source CLI tool</h3>
+          <small>Open Source club</small>
+          <p>A small developer tool with its first merged pull requests.</p>
+        </div>
+      </article>
+    </div>
+
+    <h2 id="join">How to join.</h2>
+    <ol class="three steps">
+      <li><span>1</span><h3>Pick a club</h3><p>Choose Hackathon, ICPC, Open Source or Robotics and fill the interest form.</p></li>
+      <li><span>2</span><h3>Join a session</h3><p>Meet the club lead, find a team of up to three and choose a first project.</p></li>
+      <li><span>3</span><h3>Ship and demo</h3><p>Build in public, get mentor feedback and demo at the next event.</p></li>
+    </ol>
+
+    <div class="cta">
+      <div>
+        <h2>Bring your idea to the lab.</h2>
+        <p>Open to every BST student. Pick a club and start building.</p>
+        <div class="buttons">
+          <a href="#join" class="btn btn-fill">Join the lab</a>
+          <a href="#clubs" class="btn btn-line">Meet the clubs</a>
+        </div>
+      </div>
+      <img src="./assets/art/cubes-cta.svg" alt="Colorful cubes illustration">
+    </div>
+
+    <h2>Clubs at a glance</h2>
+    <div class="scroll">
+      <table>
+        <tr><th>Club</th><th>What you do</th><th>What you ship</th></tr>
+        <tr><td>Hackathon</td><td>Build a working prototype with a team and demo it live.</td><td>Prototypes and demos</td></tr>
+        <tr><td>ICPC</td><td>Train for contests with weekly problem-solving rounds.</td><td>Contest rankings</td></tr>
+        <tr><td>Open Source</td><td>Read real codebases and send your first pull requests.</td><td>Merged contributions</td></tr>
+        <tr><td>Robotics</td><td>Wire sensors and motors into machines that move.</td><td>Working robots</td></tr>
+      </table>
+    </div>
+
+    <h2>Common questions</h2>
+    <details open>
+      <summary>How do I join the lab?</summary>
+      <p>Pick a club, fill the interest form and show up to the next session. New members are welcome every month.</p>
+    </details>
+    <details>
+      <summary>Do I need prior experience?</summary>
+      <p>Add your answer here.</p>
+    </details>
+    <details>
+      <summary>Can I propose my own project?</summary>
+      <p>Add your answer here.</p>
+    </details>
+  </section>
+
+  <footer id="contact">
+    <img src="./assets/logo/bosscoder-logo-white.png" alt="Bosscoder School of Technology">
+    <nav>
+      <a href="#clubs">Clubs</a>
+      <a href="#projects">Projects</a>
+      <a href="#join">Join</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <p>Bosscoder School of Technology, S-VYASA</p>
+  </footer>
+</body>
+</html>
